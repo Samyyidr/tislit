@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light only">
+    <title>Tislit &mdash; Commande</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+<body>
+
+    <header class="entete">
+        <div class="entete-inner">
+            <a href="../index.html" class="logo">Tislit</a>
+            <div class="recherche-zone">
+                <span class="loupe">&#9906;</span>
+                <input type="text" id="recherche" placeholder="recherche">
+            </div>
+            <div class="entete-actions">
+                <a href="favoris.html" class="action">
+                    <span class="action-ico">&#9825;</span>
+                    <span class="action-txt">favoris (<span id="compteur-favoris">0</span>)</span>
+                </a>
+                <a href="commande.html" class="action">
+                    <span class="action-ico">&#128722;</span>
+                    <span class="action-txt">Panier (<span id="compteur-panier">0</span>)</span>
+                </a>
+                <a href="connexion.html" class="bouton-compte" id="lien-compte">se connecter</a>
+            </div>
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="../index.html">&#10070; Accueil</a></li>
+                <li><a href="produits.html">&#10070; Produits</a></li>
+                <li><a href="histoire.html">&#10070; Histoire</a></li>
+                <li><a href="favoris.html">&#10070; Favoris</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="panier">
+            <h2 class="titre-section">Votre Panier</h2>
+            <div id="contenu-panier"></div>
+        </section>
+
+        <section class="histoire">
+            <h2 class="titre-section">Finaliser la commande</h2>
+            <div class="histoire-grille">
+                <form id="formulaire-commande" class="formulaire" novalidate>
+                    <fieldset>
+                        <legend>Vos coordonn&eacute;es</legend>
+                        <p class="ligne-champ">
+                            <label for="nom">Nom complet</label>
+                            <input type="text" id="nom" name="nom" placeholder="Pr&eacute;nom Nom">
+                            <span class="champ-erreur" id="err-nom"></span>
+                        </p>
+                        <p class="ligne-champ">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="vous@exemple.com">
+                            <span class="champ-erreur" id="err-email"></span>
+                        </p>
+                        <p class="ligne-champ">
+                            <label for="tel">T&eacute;l&eacute;phone</label>
+                            <input type="text" id="tel" name="tel" placeholder="0550 00 00 00">
+                            <span class="champ-erreur" id="err-tel"></span>
+                        </p>
+                        <p class="ligne-champ">
+                            <label for="taille">Taille</label>
+                            <select id="taille" name="taille">
+                                <option value="">Choisir&hellip;</option>
+                                <option>34</option><option>36</option><option>38</option>
+                                <option>40</option><option>42</option><option>44</option>
+                                <option value="sur-mesure">Sur mesure</option>
+                            </select>
+                        </p>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Livraison &amp; finitions</legend>
+                        <p class="ligne-radio">
+                            <label><input type="radio" name="livraison" value="standard" checked> Standard (offerte)</label>
+                            <label><input type="radio" name="livraison" value="express"> Express (48h)</label>
+                            <label><input type="radio" name="livraison" value="atelier"> Retrait &agrave; l'atelier</label>
+                        </p>
+                        <p class="ligne-champ ligne-texte">
+                            <label for="message">Message (broderie personnalis&eacute;e&hellip;)</label>
+                            <textarea id="message" name="message" rows="4" cols="40" placeholder="Optionnel"></textarea>
+                        </p>
+                        <p class="ligne-case">
+                            <label><input type="checkbox" id="cgv"> J'accepte les conditions de vente. <sup>*</sup></label>
+                        </p>
+                    </fieldset>
+
+                    <p class="ligne-boutons">
+                        <input type="submit" value="Confirmer la commande" class="btn btn-plein">
+                        <input type="reset" value="Effacer" class="btn btn-vide">
+                    </p>
+                    <p id="message-confirmation" class="message-confirmation" style="display:none;"></p>
+                </form>
+
+                <aside class="histoire-aside">
+                    <h3>Questions fr&eacute;quentes</h3>
+                    <details>
+                        <summary>Proposez-vous le sur-mesure ?</summary>
+                        <p>Oui. Indiquez vos mesures dans le message ; nos brodeuses adaptent chaque taqendurt.</p>
+                    </details>
+                    <details>
+                        <summary>Quels d&eacute;lais pour une robe de mariage ?</summary>
+                        <p>Comptez 3 &agrave; 6 semaines selon la richesse de la broderie.</p>
+                    </details>
+                    <h3 class="aside-carte-titre">Notre atelier</h3>
+                    <p class="aside-adresse">Tizi Ouzou, Kabylie &mdash; Alg&eacute;rie</p>
+                    <iframe title="Carte de l'atelier" class="carte-iframe"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=4.04%2C36.69%2C4.10%2C36.73&amp;layer=mapnik"
+                        width="100%" height="220" loading="lazy"></iframe>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pied">
+        <div class="pied-inner">
+            <p class="pied-reseaux">Suivez-nous sur les r&eacute;seaux sociaux :</p>
+            <div class="reseaux">
+                <a href="#" class="rs" title="YouTube">&#9658;</a>
+                <a href="#" class="rs" title="Facebook">f</a>
+                <a href="#" class="rs" title="WhatsApp">&#9990;</a>
+                <a href="#" class="rs" title="Instagram">&#9678;</a>
+                <a href="#" class="rs" title="X">&#10005;</a>
+            </div>
+        </div>
+        <p class="pied-bas">&copy; 2024 Tislit &middot; Robes kabyles &middot; &#11817; Tafat n Idurar &#11817;</p>
+    </footer>
+
+    <script src="../javascript/data.js"></script>
+    <script src="../javascript/commun.js"></script>
+    <script src="../javascript/commande.js"></script>
+</body>
+</html>

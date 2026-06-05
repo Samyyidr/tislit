@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light only">
+    <title>Tislit &mdash; Mes favoris</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+<body>
+
+    <header class="entete">
+        <div class="entete-inner">
+            <a href="../index.html" class="logo">Tislit</a>
+            <div class="recherche-zone">
+                <span class="loupe">&#9906;</span>
+                <input type="text" id="recherche" placeholder="recherche">
+            </div>
+            <div class="entete-actions">
+                <a href="favoris.html" class="action">
+                    <span class="action-ico">&#9825;</span>
+                    <span class="action-txt">favoris (<span id="compteur-favoris">0</span>)</span>
+                </a>
+                <a href="commande.html" class="action">
+                    <span class="action-ico">&#128722;</span>
+                    <span class="action-txt">Panier (<span id="compteur-panier">0</span>)</span>
+                </a>
+                <a href="connexion.html" class="bouton-compte" id="lien-compte">se connecter</a>
+            </div>
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="../index.html">&#10070; Accueil</a></li>
+                <li><a href="produits.html">&#10070; Produits</a></li>
+                <li><a href="histoire.html">&#10070; Histoire</a></li>
+                <li><a href="favoris.html">&#10070; Favoris</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="favoris-zone">
+            <h2 class="titre-section">Mes favoris</h2>
+            <p class="sous-titre">Les robes que vous avez aim&eacute;es.</p>
+            <div id="liste-favoris" class="grille-produits"></div>
+        </section>
+    </main>
+
+    <footer class="pied">
+        <div class="pied-inner">
+            <p class="pied-reseaux">Suivez-nous sur les r&eacute;seaux sociaux :</p>
+            <div class="reseaux">
+                <a href="#" class="rs" title="YouTube">&#9658;</a>
+                <a href="#" class="rs" title="Facebook">f</a>
+                <a href="#" class="rs" title="WhatsApp">&#9990;</a>
+                <a href="#" class="rs" title="Instagram">&#9678;</a>
+                <a href="#" class="rs" title="X">&#10005;</a>
+            </div>
+        </div>
+        <p class="pied-bas">&copy; 2024 Tislit &middot; Robes kabyles &middot; &#11817; Tafat n Idurar &#11817;</p>
+    </footer>
+
+    <script src="../javascript/data.js"></script>
+    <script src="../javascript/commun.js"></script>
+    <script src="../javascript/favoris.js"></script>
+</body>
+</html>

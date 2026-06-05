@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light only">
+    <title>Tislit &mdash; Inscription</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+<body>
+
+    <header class="entete">
+        <div class="entete-inner">
+            <a href="../index.html" class="logo">Tislit</a>
+            <div class="recherche-zone">
+                <span class="loupe">&#9906;</span>
+                <input type="text" id="recherche" placeholder="recherche">
+            </div>
+            <div class="entete-actions">
+                <a href="favoris.html" class="action">
+                    <span class="action-ico">&#9825;</span>
+                    <span class="action-txt">favoris (<span id="compteur-favoris">0</span>)</span>
+                </a>
+                <a href="commande.html" class="action">
+                    <span class="action-ico">&#128722;</span>
+                    <span class="action-txt">Panier (<span id="compteur-panier">0</span>)</span>
+                </a>
+                <a href="connexion.html" class="bouton-compte" id="lien-compte">se connecter</a>
+            </div>
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="../index.html">&#10070; Accueil</a></li>
+                <li><a href="produits.html">&#10070; Produits</a></li>
+                <li><a href="histoire.html">&#10070; Histoire</a></li>
+                <li><a href="favoris.html">&#10070; Favoris</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-bandeau">
+        <h1>Cr&eacute;er un compte</h1>
+    </div>
+
+    <main class="auth-zone">
+        <section class="auth-carte">
+            <div class="medaillon-mini">T</div>
+            <h2 class="auth-titre">Inscription</h2>
+            <p class="auth-sous">Rejoignez Tislit et suivez vos commandes.</p>
+
+            <form id="form-inscription" novalidate>
+                <p class="ligne-champ">
+                    <label for="nom">Nom complet</label>
+                    <input type="text" id="nom" name="nom" placeholder="Pr&eacute;nom Nom">
+                    <span class="champ-erreur" id="err-nom"></span>
+                </p>
+                <p class="ligne-champ">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="vous@exemple.com">
+                    <span class="champ-erreur" id="err-email"></span>
+                </p>
+                <p class="ligne-champ">
+                    <label for="tel">T&eacute;l&eacute;phone (facultatif)</label>
+                    <input type="text" id="tel" name="tel" placeholder="0550 00 00 00">
+                    <span class="champ-erreur" id="err-tel"></span>
+                </p>
+                <p class="ligne-champ">
+                    <label for="mdp">Mot de passe</label>
+                    <input type="password" id="mdp" name="mdp" placeholder="6 caract&egrave;res, lettres + chiffres">
+                    <span class="champ-erreur" id="err-mdp"></span>
+                </p>
+                <p class="ligne-champ">
+                    <label for="mdp2">Confirmer le mot de passe</label>
+                    <input type="password" id="mdp2" name="mdp2" placeholder="R&eacute;p&eacute;tez le mot de passe">
+                    <span class="champ-erreur" id="err-mdp2"></span>
+                </p>
+                <p class="ligne-case">
+                    <label><input type="checkbox" id="cgu"> J'accepte les conditions d'utilisation. <sup>*</sup></label>
+                </p>
+                <p class="ligne-boutons">
+                    <input type="submit" value="Cr&eacute;er mon compte" class="btn btn-plein btn-large">
+                </p>
+                <a class="auth-lien" href="connexion.html">D&eacute;j&agrave; un compte ? Se connecter</a>
+                <p id="auth-message" class="message-confirmation" style="display:none;"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="pied">
+        <p class="pied-bas">&copy; 2024 Tislit &middot; Robes kabyles &middot; &#11817; Tafat n Idurar &#11817;</p>
+    </footer>
+
+    <script src="../javascript/data.js"></script>
+    <script src="../javascript/commun.js"></script>
+    <script src="../javascript/inscription.js"></script>
+</body>
+</html>

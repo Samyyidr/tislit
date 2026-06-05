@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light only">
+    <title>Tislit &mdash; Histoire</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+<body>
+
+    <header class="entete">
+        <div class="entete-inner">
+            <a href="../index.html" class="logo">Tislit</a>
+            <div class="recherche-zone">
+                <span class="loupe">&#9906;</span>
+                <input type="text" id="recherche" placeholder="recherche">
+            </div>
+            <div class="entete-actions">
+                <a href="favoris.html" class="action">
+                    <span class="action-ico">&#9825;</span>
+                    <span class="action-txt">favoris (<span id="compteur-favoris">0</span>)</span>
+                </a>
+                <a href="commande.html" class="action">
+                    <span class="action-ico">&#128722;</span>
+                    <span class="action-txt">Panier (<span id="compteur-panier">0</span>)</span>
+                </a>
+                <a href="connexion.html" class="bouton-compte" id="lien-compte">se connecter</a>
+            </div>
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="../index.html">&#10070; Accueil</a></li>
+                <li><a href="produits.html">&#10070; Produits</a></li>
+                <li><a href="histoire.html">&#10070; Histoire</a></li>
+                <li><a href="favoris.html">&#10070; Favoris</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-bandeau">
+        <h1>Notre histoire</h1>
+    </div>
+
+    <main class="histoire-page">
+        <article>
+            <p>
+                La robe kabyle, ou <em>taqendurt</em>, est bien plus qu'un v&ecirc;tement : c'est une m&eacute;moire
+                tiss&eacute;e. Chaque motif brod&eacute; raconte un village, une famille, une saison de la vie.
+            </p>
+
+            <h2>Des motifs qui parlent</h2>
+            <p>
+                Les losanges, triangles et lignes bris&eacute;es des broderies kabyles &eacute;voquent la nature,
+                la fertilit&eacute; et la protection. Les couleurs &mdash; jaune safran, rouge corail, vert et bleu &mdash;
+                sont puis&eacute;es dans les pigments des montagnes du Djurdjura.
+            </p>
+
+            <figure class="histoire-figure">
+                <img src="../images/tafsut.jpg" alt="Robe kabyle traditionnelle multicolore">
+                <img src="../images/tafat.jpg" alt="Robe kabyle &agrave; rayures et pompons">
+                <img src="../images/dihya.jpg" alt="Robe kabyle de c&eacute;r&eacute;monie bleu nuit">
+                <figcaption>Trois g&eacute;n&eacute;rations de styles, un m&ecirc;me h&eacute;ritage.</figcaption>
+            </figure>
+
+            <h2>Quelques rep&egrave;res</h2>
+            <p class="repere"><strong>Antiquit&eacute; :</strong> le tissage berb&egrave;re accompagne d&eacute;j&agrave; les grandes &eacute;tapes de la vie.</p>
+            <p class="repere"><strong>XIXe si&egrave;cle :</strong> la robe kabyle se pare de broderies de soie et de fil d'or.</p>
+            <p class="repere"><strong>Aujourd'hui :</strong> Tislit r&eacute;invente la taqendurt en gardant l'&acirc;me des motifs ancestraux.</p>
+
+            <h2>La promesse Tislit</h2>
+            <p>
+                Nous travaillons avec des brodeuses de Kabylie pour pr&eacute;server ce savoir-faire, tout en
+                proposant des coupes adapt&eacute;es &agrave; la vie d'aujourd'hui : c&eacute;r&eacute;monie, f&ecirc;te ou quotidien.
+            </p>
+
+            <p style="text-align:center; margin-top:24px;">
+                <a href="produits.html" class="btn btn-plein">D&eacute;couvrir la collection</a>
+            </p>
+        </article>
+    </main>
+
+    <footer class="pied">
+        <div class="pied-inner">
+            <p class="pied-reseaux">Suivez-nous sur les r&eacute;seaux sociaux :</p>
+            <div class="reseaux">
+                <a href="#" class="rs" title="YouTube">&#9658;</a>
+                <a href="#" class="rs" title="Facebook">f</a>
+                <a href="#" class="rs" title="WhatsApp">&#9990;</a>
+                <a href="#" class="rs" title="Instagram">&#9678;</a>
+                <a href="#" class="rs" title="X">&#10005;</a>
+            </div>
+        </div>
+        <p class="pied-bas">&copy; 2024 Tislit &middot; Robes kabyles &middot; &#11817; Tafat n Idurar &#11817;</p>
+    </footer>
+
+    <script src="../javascript/data.js"></script>
+    <script src="../javascript/commun.js"></script>
+    <script src="../javascript/histoire.js"></script>
+</body>
+</html>

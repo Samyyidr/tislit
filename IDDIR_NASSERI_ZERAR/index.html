@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light only">
+    <title>Tislit &mdash; Robes kabyles traditionnelles</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+
+    <!-- ====== EN-TÊTE + NAVIGATION (présente sur toutes les pages) ====== -->
+    <header class="entete">
+        <div class="entete-inner">
+            <a href="index.html" class="logo">Tislit</a>
+
+            <div class="recherche-zone">
+                <span class="loupe">&#9906;</span>
+                <input type="text" id="recherche" placeholder="recherche">
+            </div>
+
+            <div class="entete-actions">
+                <a href="content/favoris.html" class="action">
+                    <span class="action-ico">&#9825;</span>
+                    <span class="action-txt">favoris (<span id="compteur-favoris">0</span>)</span>
+                </a>
+                <a href="content/commande.html" class="action">
+                    <span class="action-ico">&#128722;</span>
+                    <span class="action-txt">Panier (<span id="compteur-panier">0</span>)</span>
+                </a>
+                <a href="content/connexion.html" class="bouton-compte" id="lien-compte">se connecter</a>
+            </div>
+        </div>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">&#10070; Accueil</a></li>
+                <li><a href="content/produits.html">&#10070; Produits</a></li>
+                <li><a href="content/histoire.html">&#10070; Histoire</a></li>
+                <li><a href="content/favoris.html">&#10070; Favoris</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- BANNIÈRE -->
+        <section class="banniere">
+            <p class="banniere-txt">Porter une robe, c'est porter une histoire</p>
+        </section>
+
+        <!-- CATÉGORIES décoratives (cliquables -> page produits filtrée) -->
+        <section id="categories" class="categories">
+            <div class="cat-grille" id="cat-grille"></div>
+        </section>
+
+        <!-- NOUVEAUTÉS (aperçu de quelques robes) -->
+        <section class="nouveautes">
+            <h2 class="titre-section">Nos coups de c&oelig;ur</h2>
+            <p class="sous-titre">Un aper&ccedil;u de la collection &mdash; d&eacute;couvrez-la enti&egrave;rement.</p>
+            <div id="apercu-produits" class="grille-produits"></div>
+            <p class="centre-bouton">
+                <a href="content/produits.html" class="btn btn-plein">Voir toute la collection</a>
+            </p>
+        </section>
+
+        <!-- À PROPOS -->
+        <section id="apropos" class="apropos">
+            <h2 class="apropos-titre">&#10070; &Agrave; PROPOS DE NOUS &#10070;</h2>
+            <p>
+                Tislit est une marque de robes kabyles qui c&eacute;l&egrave;bre la richesse de la culture et de
+                l'histoire berb&egrave;res. Nos cr&eacute;ations allient tradition et modernit&eacute; pour offrir aux
+                femmes des pi&egrave;ces uniques, &eacute;l&eacute;gantes et intemporelles.
+            </p>
+            <p>
+                Nous croyons en une mode authentique, accessible et responsable : toutes nos robes sont con&ccedil;ues
+                &agrave; partir de mati&egrave;res respectueuses de l'environnement et de la nature.
+            </p>
+            <p>
+                Chaque mod&egrave;le refl&egrave;te l'individualit&eacute; et la diversit&eacute; des styles, en s'inspirant
+                des motifs ancestraux et des palettes naturelles, tout en restant adapt&eacute; aux tendances
+                contemporaines. Que ce soit pour une c&eacute;r&eacute;monie, une f&ecirc;te ou le quotidien, Tislit vous
+                accompagne avec des cr&eacute;ations qui incarnent culture, &eacute;l&eacute;gance et conscience &eacute;cologique.
+            </p>
+        </section>
+    </main>
+
+    <!-- ====== PIED DE PAGE ====== -->
+    <footer class="pied">
+        <div class="pied-inner">
+            <p class="pied-reseaux">Suivez-nous sur les r&eacute;seaux sociaux :</p>
+            <div class="reseaux">
+                <a href="#" class="rs" title="YouTube">&#9658;</a>
+                <a href="#" class="rs" title="Facebook">f</a>
+                <a href="#" class="rs" title="WhatsApp">&#9990;</a>
+                <a href="#" class="rs" title="Instagram">&#9678;</a>
+                <a href="#" class="rs" title="X">&#10005;</a>
+            </div>
+        </div>
+        <p class="pied-bas">&copy; 2024 Tislit &middot; Robes kabyles &middot; &#11817; Tafat n Idurar &#11817;</p>
+    </footer>
+
+    <!-- Scripts externes (séparés, exigé par l'énoncé) -->
+    <script src="javascript/data.js"></script>
+    <script src="javascript/commun.js"></script>
+    <script src="javascript/accueil.js"></script>
+</body>
+</html>
